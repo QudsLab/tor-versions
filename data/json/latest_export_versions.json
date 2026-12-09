@@ -31,11 +31,15 @@
     },
     {
       "file_name": "tor-expert-bundle-windows-i686-16.0.4.tar.gz",
-      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-i686-16.0.4.tar.gz"
+      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-i686-16.0.4.tar.gz",
+      "daemon_version": "0.4.9.18",
+      "daemon_hash": "3db2759e4776c6709a627bc7c98b164116b9b4603c6038445e2e066ca4a6b63e"
     },
     {
       "file_name": "tor-expert-bundle-windows-x86_64-16.0.4.tar.gz",
-      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-x86_64-16.0.4.tar.gz"
+      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-x86_64-16.0.4.tar.gz",
+      "daemon_version": "0.4.9.18",
+      "daemon_hash": "67a4e82af0ff88e04d0cda06d185ce9f140001f182d485295f6e0442925abf43"
     }
   ]
 }
