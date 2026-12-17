@@ -440165,5 +440165,178 @@
                 "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a1/tor-browser-windows-x86_64-portable-17.0a1.exe"
             }
         ]
+    },
+    {
+        "version": "17.0a2",
+        "files": [
+            {
+                "file_name": "tor-browser-17.0a2-androidTest.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-17.0a2-androidTest.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-android-aarch64-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-android-aarch64-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-android-armv7-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-android-armv7-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-android-symbols-17.0a2.zip",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-android-symbols-17.0a2.zip"
+            },
+            {
+                "file_name": "tor-browser-android-x86_64-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-android-x86_64-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-linux-aarch64--16.0a13-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-aarch64--16.0a13-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-aarch64--16.0a14-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-aarch64--16.0a14-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-aarch64--17.0a1-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-aarch64--17.0a1-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-aarch64-17.0a2.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-aarch64-17.0a2.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-aarch64-17.0a2.tar.xz",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-aarch64-17.0a2.tar.xz"
+            },
+            {
+                "file_name": "tor-browser-linux-x86_64--16.0a13-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-x86_64--16.0a13-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-x86_64--16.0a14-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-x86_64--16.0a14-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-x86_64--17.0a1-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-x86_64--17.0a1-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-x86_64-17.0a2.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-x86_64-17.0a2.mar"
+            },
+            {
+                "file_name": "tor-browser-linux-x86_64-17.0a2.tar.xz",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-linux-x86_64-17.0a2.tar.xz"
+            },
+            {
+                "file_name": "tor-browser-macos--16.0a13-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-macos--16.0a13-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-macos--16.0a14-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-macos--16.0a14-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-macos--17.0a1-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-macos--17.0a1-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-macos-17.0a2.dmg",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-macos-17.0a2.dmg"
+            },
+            {
+                "file_name": "tor-browser-macos-17.0a2.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-macos-17.0a2.mar"
+            },
+            {
+                "file_name": "tor-browser-noopt-android-aarch64-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-noopt-android-aarch64-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-noopt-android-armv7-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-noopt-android-armv7-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-noopt-android-x86_64-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-noopt-android-x86_64-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-qa-android-aarch64-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-aarch64-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-qa-android-aarch64-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-aarch64-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-qa-android-armv7-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-armv7-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-qa-android-armv7-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-armv7-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-qa-android-x86_64-17.0a2.apk",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-x86_64-17.0a2.apk"
+            },
+            {
+                "file_name": "tor-browser-qa-android-x86_64-17.0a2.apk.idsig",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-android-x86_64-17.0a2.apk.idsig"
+            },
+            {
+                "file_name": "tor-browser-qa-unsign-android-aarch64-17.0a2.bspatch",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-unsign-android-aarch64-17.0a2.bspatch"
+            },
+            {
+                "file_name": "tor-browser-qa-unsign-android-armv7-17.0a2.bspatch",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-unsign-android-armv7-17.0a2.bspatch"
+            },
+            {
+                "file_name": "tor-browser-qa-unsign-android-x86_64-17.0a2.bspatch",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-qa-unsign-android-x86_64-17.0a2.bspatch"
+            },
+            {
+                "file_name": "tor-browser-windows-i686--16.0a13-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-i686--16.0a13-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-i686--16.0a14-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-i686--16.0a14-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-i686--17.0a1-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-i686--17.0a1-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-i686-17.0a2.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-i686-17.0a2.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-i686-portable-17.0a2.exe",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-i686-portable-17.0a2.exe"
+            },
+            {
+                "file_name": "tor-browser-windows-x86_64--16.0a13-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-x86_64--16.0a13-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-x86_64--16.0a14-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-x86_64--16.0a14-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-x86_64--17.0a1-17.0a2.incremental.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-x86_64--17.0a1-17.0a2.incremental.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-x86_64-17.0a2.mar",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-x86_64-17.0a2.mar"
+            },
+            {
+                "file_name": "tor-browser-windows-x86_64-portable-17.0a2.exe",
+                "url": "https://archive.torproject.org/tor-package-archive/torbrowser/17.0a2/tor-browser-windows-x86_64-portable-17.0a2.exe"
+            }
+        ]
     }
 ]
