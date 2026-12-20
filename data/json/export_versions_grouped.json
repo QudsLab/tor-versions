@@ -37,12 +37,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5/tor-win32-0.2.6.7.zip"
         },
         {
-            "file_name": "tor-win32-0.2.6.1-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5-alpha-1/tor-win32-0.2.6.1-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.6.7.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5.1/tor-win32-0.2.6.7.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.6.1-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5-alpha-1/tor-win32-0.2.6.1-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.2.6.1-alpha.zip",
@@ -53,12 +53,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5.2/tor-win32-0.2.6.9.zip"
         },
         {
-            "file_name": "tor-win32-0.2.6.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5a3/tor-win32-0.2.6.2-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.6.9.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5.3/tor-win32-0.2.6.9.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.6.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/4.5a3/tor-win32-0.2.6.2-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.2.6.3-alpha.zip",
@@ -81,12 +81,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0a1/tor-win32-0.2.6.7.zip"
         },
         {
-            "file_name": "tor-win32-0.2.7.1-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0a2/tor-win32-0.2.7.1-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.6.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0.2/tor-win32-0.2.6.10.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.7.1-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0a2/tor-win32-0.2.7.1-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.1-alpha.zip",
@@ -97,12 +97,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0.3/tor-win32-0.2.6.10.zip"
         },
         {
-            "file_name": "tor-win32-0.2.6.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0.4/tor-win32-0.2.6.10.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.7.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0a4/tor-win32-0.2.7.2-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.6.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.0.4/tor-win32-0.2.6.10.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
@@ -137,12 +137,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5a2/tor-win32-0.2.7.2-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.2.7.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5a3/tor-win32-0.2.7.2-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.7.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5.3/tor-win32-0.2.7.6.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.7.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5a3/tor-win32-0.2.7.2-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
@@ -154,11 +154,11 @@
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5.5/tor-win32-0.2.7.6.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5a5/tor-win32-0.2.7.6.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5a5/tor-win32-0.2.7.6.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/5.5.5/tor-win32-0.2.7.6.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
@@ -170,19 +170,19 @@
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0a1/tor-win32-0.2.7.6.zip"
-        },
-        {
-            "file_name": "tor-win32-0.2.7.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0.1/tor-win32-0.2.7.6.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0.2/tor-win32-0.2.7.6.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0a1/tor-win32-0.2.7.6.zip"
         },
         {
             "file_name": "tor-win32-0.2.7.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0a2/tor-win32-0.2.7.6.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.7.6.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0.2/tor-win32-0.2.7.6.zip"
         },
         {
             "file_name": "tor-win32-0.2.8.1-alpha.zip",
@@ -193,12 +193,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0.3/tor-win32-0.2.7.6.zip"
         },
         {
-            "file_name": "tor-win32-0.2.8.1-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0a4/tor-win32-0.2.8.1-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.8.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0.4/tor-win32-0.2.8.6.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.8.1-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.0a4/tor-win32-0.2.8.1-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.2.8.2-alpha.zip",
@@ -233,12 +233,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.5.1/tor-win32-0.2.9.10.zip"
         },
         {
-            "file_name": "tor-win32-0.2.9.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.5.2/tor-win32-0.2.9.10.zip"
-        },
-        {
             "file_name": "tor-win32-0.2.8.5-rc.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.5a2/tor-win32-0.2.8.5-rc.zip"
+        },
+        {
+            "file_name": "tor-win32-0.2.9.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/6.5.2/tor-win32-0.2.9.10.zip"
         },
         {
             "file_name": "tor-win32-0.2.9.2-alpha.zip",
@@ -321,12 +321,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5/tor-win32-0.3.2.9.zip"
         },
         {
-            "file_name": "tor-win32-0.3.1.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5a1/tor-win32-0.3.1.3-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.2.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5.1/tor-win32-0.3.2.10.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.1.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5a1/tor-win32-0.3.1.3-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.3.1.4-alpha.zip",
@@ -341,12 +341,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5.3/tor-win32-0.3.2.10.zip"
         },
         {
-            "file_name": "tor-win32-0.3.2.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5.4/tor-win32-0.3.2.10.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.1.5-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5a4/tor-win32-0.3.1.5-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.2.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/7.5.4/tor-win32-0.3.2.10.zip"
         },
         {
             "file_name": "tor-win32-0.3.2.10.zip",
@@ -413,14 +413,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.1/tor-win64-0.3.4.8.zip"
         },
         {
-            "file_name": "tor-win32-0.3.4.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.2/tor-win32-0.3.4.8.zip"
-        },
-        {
-            "file_name": "tor-win64-0.3.4.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.2/tor-win64-0.3.4.8.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.3.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a2/tor-win32-0.3.3.2-alpha.zip"
         },
@@ -429,12 +421,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a2/tor-win64-0.3.3.2-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.3.3.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a3/tor-win32-0.3.3.3-alpha.zip"
+            "file_name": "tor-win32-0.3.4.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.2/tor-win32-0.3.4.8.zip"
         },
         {
-            "file_name": "tor-win64-0.3.3.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a3/tor-win64-0.3.3.3-alpha.zip"
+            "file_name": "tor-win64-0.3.4.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.2/tor-win64-0.3.4.8.zip"
         },
         {
             "file_name": "tor-win32-0.3.4.8.zip",
@@ -445,12 +437,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.3/tor-win64-0.3.4.8.zip"
         },
         {
-            "file_name": "tor-win32-0.3.4.9.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.4/tor-win32-0.3.4.9.zip"
+            "file_name": "tor-win32-0.3.3.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a3/tor-win32-0.3.3.3-alpha.zip"
         },
         {
-            "file_name": "tor-win64-0.3.4.9.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.4/tor-win64-0.3.4.9.zip"
+            "file_name": "tor-win64-0.3.3.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a3/tor-win64-0.3.3.3-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.3.3.3-alpha.zip",
@@ -461,12 +453,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a4/tor-win64-0.3.3.3-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.3.3.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a5/tor-win32-0.3.3.3-alpha.zip"
+            "file_name": "tor-win32-0.3.4.9.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.4/tor-win32-0.3.4.9.zip"
         },
         {
-            "file_name": "tor-win64-0.3.3.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a5/tor-win64-0.3.3.3-alpha.zip"
+            "file_name": "tor-win64-0.3.4.9.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.4/tor-win64-0.3.4.9.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.7.zip",
@@ -475,6 +467,22 @@
         {
             "file_name": "tor-win64-0.3.5.7.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.5/tor-win64-0.3.5.7.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.3.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a5/tor-win32-0.3.3.3-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.3.3.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a5/tor-win64-0.3.3.3-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.3.5-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a6/tor-win32-0.3.3.5-rc.zip"
+        },
+        {
+            "file_name": "tor-win64-0.3.3.5-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a6/tor-win64-0.3.3.5-rc.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.7.zip",
@@ -486,11 +494,11 @@
         },
         {
             "file_name": "tor-win32-0.3.3.5-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a6/tor-win32-0.3.3.5-rc.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a7/tor-win32-0.3.3.5-rc.zip"
         },
         {
             "file_name": "tor-win64-0.3.3.5-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a6/tor-win64-0.3.3.5-rc.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a7/tor-win64-0.3.3.5-rc.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.8.zip",
@@ -499,14 +507,6 @@
         {
             "file_name": "tor-win64-0.3.5.8.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.7/tor-win64-0.3.5.8.zip"
-        },
-        {
-            "file_name": "tor-win32-0.3.3.5-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a7/tor-win32-0.3.3.5-rc.zip"
-        },
-        {
-            "file_name": "tor-win64-0.3.3.5-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a7/tor-win64-0.3.3.5-rc.zip"
         },
         {
             "file_name": "tor-win32-0.3.3.5-rc.zip",
@@ -525,20 +525,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.8/tor-win64-0.3.5.8.zip"
         },
         {
-            "file_name": "tor-win32-0.3.5.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.9/tor-win32-0.3.5.8.zip"
-        },
-        {
-            "file_name": "tor-win64-0.3.5.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.9/tor-win64-0.3.5.8.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.4.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a9/tor-win32-0.3.4.2-alpha.zip"
         },
         {
             "file_name": "tor-win64-0.3.4.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0a9/tor-win64-0.3.4.2-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.5.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.9/tor-win32-0.3.5.8.zip"
+        },
+        {
+            "file_name": "tor-win64-0.3.5.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.0.9/tor-win64-0.3.5.8.zip"
         },
         {
             "file_name": "tor-win32-0.3.4.6-rc.zip",
@@ -557,20 +557,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5/tor-win64-0.3.5.8.zip"
         },
         {
-            "file_name": "tor-win32-0.3.5.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.1/tor-win32-0.3.5.8.zip"
-        },
-        {
-            "file_name": "tor-win64-0.3.5.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.1/tor-win64-0.3.5.8.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.4.7-rc.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a1/tor-win32-0.3.4.7-rc.zip"
         },
         {
             "file_name": "tor-win64-0.3.4.7-rc.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a1/tor-win64-0.3.4.7-rc.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.5.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.1/tor-win32-0.3.5.8.zip"
+        },
+        {
+            "file_name": "tor-win64-0.3.5.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.1/tor-win64-0.3.5.8.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.2-alpha.zip",
@@ -589,14 +589,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.2/tor-win64-0.3.5.8.zip"
         },
         {
-            "file_name": "tor-win32-0.3.5.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a3/tor-win32-0.3.5.2-alpha.zip"
-        },
-        {
-            "file_name": "tor-win64-0.3.5.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a3/tor-win64-0.3.5.2-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.3.5.8.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.3/tor-win32-0.3.5.8.zip"
         },
@@ -605,12 +597,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.3/tor-win64-0.3.5.8.zip"
         },
         {
-            "file_name": "tor-win32-0.4.0.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.4/tor-win32-0.4.0.5.zip"
+            "file_name": "tor-win32-0.3.5.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a3/tor-win32-0.3.5.2-alpha.zip"
         },
         {
-            "file_name": "tor-win64-0.4.0.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.4/tor-win64-0.4.0.5.zip"
+            "file_name": "tor-win64-0.3.5.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a3/tor-win64-0.3.5.2-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.3-alpha.zip",
@@ -621,12 +613,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a4/tor-win64-0.3.5.3-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.3.5.5-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a5/tor-win32-0.3.5.5-alpha.zip"
+            "file_name": "tor-win32-0.4.0.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.4/tor-win32-0.4.0.5.zip"
         },
         {
-            "file_name": "tor-win64-0.3.5.5-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a5/tor-win64-0.3.5.5-alpha.zip"
+            "file_name": "tor-win64-0.4.0.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.4/tor-win64-0.4.0.5.zip"
         },
         {
             "file_name": "tor-win32-0.4.1.5.zip",
@@ -635,6 +627,14 @@
         {
             "file_name": "tor-win64-0.4.1.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5.5/tor-win64-0.4.1.5.zip"
+        },
+        {
+            "file_name": "tor-win32-0.3.5.5-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a5/tor-win32-0.3.5.5-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.3.5.5-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/8.5a5/tor-win64-0.3.5.5-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.3.5.5-alpha.zip",
@@ -717,20 +717,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a1/tor-win64-0.4.0.4-rc.zip"
         },
         {
-            "file_name": "tor-win32-0.4.1.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a2/tor-win32-0.4.1.2-alpha.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.1.2-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a2/tor-win64-0.4.1.2-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.1.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.2/tor-win32-0.4.1.6.zip"
         },
         {
             "file_name": "tor-win64-0.4.1.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.2/tor-win64-0.4.1.6.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.1.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a2/tor-win32-0.4.1.2-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.1.2-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a2/tor-win64-0.4.1.2-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.4.1.2-alpha.zip",
@@ -749,20 +749,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.3/tor-win64-0.4.2.5.zip"
         },
         {
-            "file_name": "tor-win32-0.4.1.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a4/tor-win32-0.4.1.3-alpha.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.1.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a4/tor-win64-0.4.1.3-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.2.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.4/tor-win32-0.4.2.5.zip"
         },
         {
             "file_name": "tor-win64-0.4.2.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.4/tor-win64-0.4.2.5.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.1.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a4/tor-win32-0.4.1.3-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.1.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a4/tor-win64-0.4.1.3-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.4.2.6.zip",
@@ -773,14 +773,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.5/tor-win64-0.4.2.6.zip"
         },
         {
-            "file_name": "tor-win32-0.4.2.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.6/tor-win32-0.4.2.6.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.2.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.6/tor-win64-0.4.2.6.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.1.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a6/tor-win32-0.4.1.5.zip"
         },
@@ -789,12 +781,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a6/tor-win64-0.4.1.5.zip"
         },
         {
-            "file_name": "tor-win32-0.4.2.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.7/tor-win32-0.4.2.7.zip"
+            "file_name": "tor-win32-0.4.2.6.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.6/tor-win32-0.4.2.6.zip"
         },
         {
-            "file_name": "tor-win64-0.4.2.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.7/tor-win64-0.4.2.7.zip"
+            "file_name": "tor-win64-0.4.2.6.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.6/tor-win64-0.4.2.6.zip"
         },
         {
             "file_name": "tor-win32-0.4.2.1-alpha.zip",
@@ -806,11 +798,11 @@
         },
         {
             "file_name": "tor-win32-0.4.2.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.8/tor-win32-0.4.2.7.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.7/tor-win32-0.4.2.7.zip"
         },
         {
             "file_name": "tor-win64-0.4.2.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.8/tor-win64-0.4.2.7.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.7/tor-win64-0.4.2.7.zip"
         },
         {
             "file_name": "tor-win32-0.4.2.2-alpha.zip",
@@ -819,6 +811,14 @@
         {
             "file_name": "tor-win64-0.4.2.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0a8/tor-win64-0.4.2.2-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.2.7.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.8/tor-win32-0.4.2.7.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.2.7.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.0.8/tor-win64-0.4.2.7.zip"
         },
         {
             "file_name": "tor-win32-0.4.2.7.zip",
@@ -869,6 +869,14 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5a2/tor-win64-0.4.2.3-alpha.zip"
         },
         {
+            "file_name": "tor-win32-0.4.3.6.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.3/tor-win32-0.4.3.6.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.3.6.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.3/tor-win64-0.4.3.6.zip"
+        },
+        {
             "file_name": "tor-win32-0.4.2.4-rc.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5a3/tor-win32-0.4.2.4-rc.zip"
         },
@@ -878,11 +886,11 @@
         },
         {
             "file_name": "tor-win32-0.4.3.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.3/tor-win32-0.4.3.6.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.4/tor-win32-0.4.3.6.zip"
         },
         {
             "file_name": "tor-win64-0.4.3.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.3/tor-win64-0.4.3.6.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.4/tor-win64-0.4.3.6.zip"
         },
         {
             "file_name": "tor-win32-0.4.2.5.zip",
@@ -891,14 +899,6 @@
         {
             "file_name": "tor-win64-0.4.2.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5a4/tor-win64-0.4.2.5.zip"
-        },
-        {
-            "file_name": "tor-win32-0.4.3.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.4/tor-win32-0.4.3.6.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.3.6.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/9.5.4/tor-win64-0.4.3.6.zip"
         },
         {
             "file_name": "tor-win32-0.4.3.2-alpha.zip",
@@ -1013,14 +1013,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a2/tor-win64-0.4.4.1-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.4.4.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0.4/tor-win32-0.4.4.5.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.4.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0.4/tor-win64-0.4.4.5.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.4.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a4/tor-win32-0.4.4.2-alpha.zip"
         },
@@ -1029,12 +1021,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a4/tor-win64-0.4.4.2-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.4.4.4-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a5/tor-win32-0.4.4.4-rc.zip"
+            "file_name": "tor-win32-0.4.4.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0.4/tor-win32-0.4.4.5.zip"
         },
         {
-            "file_name": "tor-win64-0.4.4.4-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a5/tor-win64-0.4.4.4-rc.zip"
+            "file_name": "tor-win64-0.4.4.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0.4/tor-win64-0.4.4.5.zip"
         },
         {
             "file_name": "tor-win32-0.4.4.6.zip",
@@ -1043,6 +1035,14 @@
         {
             "file_name": "tor-win64-0.4.4.6.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0.5/tor-win64-0.4.4.6.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.4.4-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a5/tor-win32-0.4.4.4-rc.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.4.4-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.0a5/tor-win64-0.4.4.4-rc.zip"
         },
         {
             "file_name": "tor-win32-0.4.4.6.zip",
@@ -1197,20 +1197,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a3/tor-win64-0.4.4.5.zip"
         },
         {
-            "file_name": "tor-win32-0.4.5.1-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a4/tor-win32-0.4.5.1-alpha.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.5.1-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a4/tor-win64-0.4.5.1-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.5.9.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.4/tor-win32-0.4.5.9.zip"
         },
         {
             "file_name": "tor-win64-0.4.5.9.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.4/tor-win64-0.4.5.9.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.5.1-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a4/tor-win32-0.4.5.1-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.5.1-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a4/tor-win64-0.4.5.1-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.4.5.10.zip",
@@ -1221,20 +1221,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.5/tor-win64-0.4.5.10.zip"
         },
         {
-            "file_name": "tor-win32-0.4.5.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.6/tor-win32-0.4.5.10.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.5.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.6/tor-win64-0.4.5.10.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.5.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a6/tor-win32-0.4.5.2-alpha.zip"
         },
         {
             "file_name": "tor-win64-0.4.5.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a6/tor-win64-0.4.5.2-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.5.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.6/tor-win32-0.4.5.10.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.5.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.6/tor-win64-0.4.5.10.zip"
         },
         {
             "file_name": "tor-win32-0.4.5.3-rc.zip",
@@ -1245,20 +1245,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a7/tor-win64-0.4.5.3-rc.zip"
         },
         {
-            "file_name": "tor-win32-0.4.5.4-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a8/tor-win32-0.4.5.4-rc.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.5.4-rc.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a8/tor-win64-0.4.5.4-rc.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.5.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.8/tor-win32-0.4.5.10.zip"
         },
         {
             "file_name": "tor-win64-0.4.5.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5.8/tor-win64-0.4.5.10.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.5.4-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a8/tor-win32-0.4.5.4-rc.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.5.4-rc.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/10.5a8/tor-win64-0.4.5.4-rc.zip"
         },
         {
             "file_name": "tor-win32-0.4.5.10.zip",
@@ -1341,20 +1341,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.1/tor-win64-0.4.6.8.zip"
         },
         {
-            "file_name": "tor-win32-0.4.6.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a2/tor-win32-0.4.6.5.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.6.5.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a2/tor-win64-0.4.6.5.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.6.8.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.2/tor-win32-0.4.6.8.zip"
         },
         {
             "file_name": "tor-win64-0.4.6.8.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.2/tor-win64-0.4.6.8.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.6.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a2/tor-win32-0.4.6.5.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.6.5.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a2/tor-win64-0.4.6.5.zip"
         },
         {
             "file_name": "tor-win32-0.4.6.9.zip",
@@ -1365,20 +1365,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.3/tor-win64-0.4.6.9.zip"
         },
         {
-            "file_name": "tor-win32-0.4.6.9.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.4/tor-win32-0.4.6.9.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.6.9.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.4/tor-win64-0.4.6.9.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.6.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a4/tor-win32-0.4.6.5.zip"
         },
         {
             "file_name": "tor-win64-0.4.6.5.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a4/tor-win64-0.4.6.5.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.6.9.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.4/tor-win32-0.4.6.9.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.6.9.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.4/tor-win64-0.4.6.9.zip"
         },
         {
             "file_name": "tor-win32-0.4.6.7.zip",
@@ -1397,14 +1397,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.6/tor-win64-0.4.6.9.zip"
         },
         {
-            "file_name": "tor-win32-0.4.6.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a7/tor-win32-0.4.6.7.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.6.7.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a7/tor-win64-0.4.6.7.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.6.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.7/tor-win32-0.4.6.10.zip"
         },
@@ -1413,12 +1405,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.7/tor-win64-0.4.6.10.zip"
         },
         {
-            "file_name": "tor-win32-0.4.6.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.9/tor-win32-0.4.6.10.zip"
+            "file_name": "tor-win32-0.4.6.7.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a7/tor-win32-0.4.6.7.zip"
         },
         {
-            "file_name": "tor-win64-0.4.6.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.9/tor-win64-0.4.6.10.zip"
+            "file_name": "tor-win64-0.4.6.7.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a7/tor-win64-0.4.6.7.zip"
         },
         {
             "file_name": "tor-win32-0.4.7.1-alpha.zip",
@@ -1427,6 +1419,14 @@
         {
             "file_name": "tor-win64-0.4.7.1-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0a9/tor-win64-0.4.7.1-alpha.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.6.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.9/tor-win32-0.4.6.10.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.6.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.0.9/tor-win64-0.4.6.10.zip"
         },
         {
             "file_name": "tor-win32-0.4.6.10.zip",
@@ -1485,14 +1485,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5/tor-win64-0.4.7.8.zip"
         },
         {
-            "file_name": "tor-win32-0.4.7.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.1/tor-win32-0.4.7.8.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.7.8.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.1/tor-win64-0.4.7.8.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.7.2-alpha.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a1/tor-win32-0.4.7.2-alpha.zip"
         },
@@ -1501,12 +1493,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a1/tor-win64-0.4.7.2-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.2/tor-win32-0.4.7.10.zip"
+            "file_name": "tor-win32-0.4.7.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.1/tor-win32-0.4.7.8.zip"
         },
         {
-            "file_name": "tor-win64-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.2/tor-win64-0.4.7.10.zip"
+            "file_name": "tor-win64-0.4.7.8.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.1/tor-win64-0.4.7.8.zip"
         },
         {
             "file_name": "tor-win32-0.4.7.3-alpha.zip",
@@ -1517,12 +1509,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a2/tor-win64-0.4.7.3-alpha.zip"
         },
         {
-            "file_name": "tor-win32-0.4.7.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a4/tor-win32-0.4.7.3-alpha.zip"
+            "file_name": "tor-win32-0.4.7.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.2/tor-win32-0.4.7.10.zip"
         },
         {
-            "file_name": "tor-win64-0.4.7.3-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a4/tor-win64-0.4.7.3-alpha.zip"
+            "file_name": "tor-win64-0.4.7.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.2/tor-win64-0.4.7.10.zip"
         },
         {
             "file_name": "tor-win32-0.4.7.10.zip",
@@ -1531,6 +1523,14 @@
         {
             "file_name": "tor-win64-0.4.7.10.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.4/tor-win64-0.4.7.10.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.7.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a4/tor-win32-0.4.7.3-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.7.3-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a4/tor-win64-0.4.7.3-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.4.7.10.zip",
@@ -1565,20 +1565,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.7/tor-win64-0.4.7.10.zip"
         },
         {
-            "file_name": "tor-win32-0.4.7.4-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a8/tor-win32-0.4.7.4-alpha.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.7.4-alpha.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a8/tor-win64-0.4.7.4-alpha.zip"
-        },
-        {
             "file_name": "tor-win32-0.4.7.11.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.8/tor-win32-0.4.7.11.zip"
         },
         {
             "file_name": "tor-win64-0.4.7.11.zip",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5.8/tor-win64-0.4.7.11.zip"
+        },
+        {
+            "file_name": "tor-win32-0.4.7.4-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a8/tor-win32-0.4.7.4-alpha.zip"
+        },
+        {
+            "file_name": "tor-win64-0.4.7.4-alpha.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/11.5a8/tor-win64-0.4.7.4-alpha.zip"
         },
         {
             "file_name": "tor-win32-0.4.7.5-alpha.zip",
@@ -1637,14 +1637,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.1/tor-expert-bundle-12.0.1-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-win32-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a2/tor-win32-0.4.7.10.zip"
-        },
-        {
-            "file_name": "tor-win64-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a2/tor-win64-0.4.7.10.zip"
-        },
-        {
             "file_name": "tor-expert-bundle-12.0.2-windows-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.2/tor-expert-bundle-12.0.2-windows-i686.tar.gz"
         },
@@ -1654,11 +1646,11 @@
         },
         {
             "file_name": "tor-win32-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a3/tor-win32-0.4.7.10.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a2/tor-win32-0.4.7.10.zip"
         },
         {
             "file_name": "tor-win64-0.4.7.10.zip",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a3/tor-win64-0.4.7.10.zip"
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a2/tor-win64-0.4.7.10.zip"
         },
         {
             "file_name": "tor-expert-bundle-12.0.3-windows-i686.tar.gz",
@@ -1669,12 +1661,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.3/tor-expert-bundle-12.0.3-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0a4-windows-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-windows-i686.tar.gz"
+            "file_name": "tor-win32-0.4.7.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a3/tor-win32-0.4.7.10.zip"
         },
         {
-            "file_name": "tor-expert-bundle-12.0a4-windows-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-windows-x86_64.tar.gz"
+            "file_name": "tor-win64-0.4.7.10.zip",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a3/tor-win64-0.4.7.10.zip"
         },
         {
             "file_name": "tor-expert-bundle-12.0.4-windows-i686.tar.gz",
@@ -1685,12 +1677,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-windows-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-windows-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-windows-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-windows-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-windows-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-windows-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-windows-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-windows-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0a5-windows-i686.tar.gz",
@@ -1699,6 +1691,14 @@
         {
             "file_name": "tor-expert-bundle-12.0a5-windows-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a5/tor-expert-bundle-12.0a5-windows-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-windows-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-windows-i686.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-windows-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-windows-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0.6-windows-i686.tar.gz",
@@ -1773,14 +1773,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a3/tor-expert-bundle-12.5a3-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a4-windows-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-windows-i686.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-windows-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-windows-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.5.4-windows-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-windows-i686.tar.gz"
         },
@@ -1789,12 +1781,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-windows-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-windows-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-windows-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-windows-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-windows-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-windows-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-windows-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-windows-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a5-windows-i686.tar.gz",
@@ -1805,12 +1797,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a5/tor-expert-bundle-12.5a5-windows-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-windows-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-windows-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-windows-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-windows-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-windows-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-windows-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-windows-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-windows-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5.6-windows-i686.tar.gz",
@@ -1819,6 +1811,14 @@
         {
             "file_name": "tor-expert-bundle-12.5.6-windows-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.6/tor-expert-bundle-12.5.6-windows-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-windows-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-windows-i686.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-windows-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-windows-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a7-windows-i686.tar.gz",
@@ -1837,20 +1837,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0/tor-expert-bundle-windows-x86_64-13.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-windows-i686-13.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-windows-x86_64-13.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-13.0a1-windows-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-windows-i686.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a1-windows-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-windows-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-windows-i686-13.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-windows-x86_64-13.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a2-windows-i686.tar.gz",
@@ -1901,20 +1901,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.5/tor-expert-bundle-windows-x86_64-13.0.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-windows-i686-13.0a6.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-windows-x86_64-13.0a6.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-windows-i686-13.0.6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-x86_64-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-windows-x86_64-13.0.6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-windows-i686-13.0a6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-windows-x86_64-13.0a6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-13.0.7.tar.gz",
@@ -2005,20 +2005,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5/tor-expert-bundle-windows-x86_64-13.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-windows-i686-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-windows-x86_64-13.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-windows-i686-13.5.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-x86_64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-windows-x86_64-13.5.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-windows-i686-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-windows-x86_64-13.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-13.5a2.tar.gz",
@@ -2037,14 +2037,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.2/tor-expert-bundle-windows-x86_64-13.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-windows-i686-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-windows-x86_64-13.5a3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-13.5.3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-windows-i686-13.5.3.tar.gz"
         },
@@ -2053,12 +2045,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-windows-x86_64-13.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-windows-i686-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-i686-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-windows-i686-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-x86_64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-windows-x86_64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-x86_64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-windows-x86_64-13.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-13.5a4.tar.gz",
@@ -2067,6 +2059,14 @@
         {
             "file_name": "tor-expert-bundle-windows-x86_64-13.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a4/tor-expert-bundle-windows-x86_64-13.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-windows-i686-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-windows-x86_64-13.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-13.5.5.tar.gz",
@@ -2349,20 +2349,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.1/tor-expert-bundle-windows-x86_64-14.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-windows-i686-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-windows-x86_64-14.0.2.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-windows-i686-14.0a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-x86_64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-windows-x86_64-14.0a2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-windows-i686-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-windows-x86_64-14.0.2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.0.3.tar.gz",
@@ -2381,20 +2381,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a3/tor-expert-bundle-windows-x86_64-14.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-windows-i686-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-windows-x86_64-14.0.4.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-windows-i686-14.0a4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-x86_64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-windows-x86_64-14.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-windows-i686-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-windows-x86_64-14.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.0.5.tar.gz",
@@ -2485,14 +2485,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5/tor-expert-bundle-windows-x86_64-14.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-windows-i686-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-windows-x86_64-14.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-14.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-windows-i686-14.5.1.tar.gz"
         },
@@ -2501,12 +2493,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-windows-x86_64-14.5.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-windows-i686-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-windows-i686-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-windows-i686-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-windows-x86_64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-windows-x86_64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-windows-x86_64-14.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.5.2.tar.gz",
@@ -2517,12 +2509,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.2/tor-expert-bundle-windows-x86_64-14.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-windows-i686-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-windows-i686-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-windows-i686-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-windows-x86_64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-windows-x86_64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-windows-x86_64-14.5a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.5.3.tar.gz",
@@ -2533,12 +2525,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.3/tor-expert-bundle-windows-x86_64-14.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-windows-i686-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-i686-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-windows-i686-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-x86_64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-windows-x86_64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-x86_64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-windows-x86_64-14.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.5a4.tar.gz",
@@ -2547,6 +2539,14 @@
         {
             "file_name": "tor-expert-bundle-windows-x86_64-14.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a4/tor-expert-bundle-windows-x86_64-14.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-windows-i686-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-windows-x86_64-14.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-14.5.5.tar.gz",
@@ -2861,20 +2861,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0/tor-expert-bundle-windows-x86_64-16.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-windows-i686-16.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-windows-x86_64-16.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-windows-i686-16.0a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-x86_64-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-windows-x86_64-16.0a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-windows-i686-16.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-windows-x86_64-16.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-16.0a2.tar.gz",
@@ -2885,14 +2885,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-windows-x86_64-16.0a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-windows-i686-16.0.3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-windows-x86_64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-windows-x86_64-16.0.3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-windows-i686-16.0a3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-windows-i686-16.0a3.tar.gz"
         },
@@ -2901,12 +2893,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-windows-x86_64-16.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-i686-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-i686-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-i686-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-windows-i686-16.0.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-windows-x86_64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-x86_64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-windows-x86_64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-windows-x86_64-16.0.3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-16.0a4.tar.gz",
@@ -2915,6 +2907,14 @@
         {
             "file_name": "tor-expert-bundle-windows-x86_64-16.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a4/tor-expert-bundle-windows-x86_64-16.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-i686-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-i686-16.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-windows-x86_64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-windows-x86_64-16.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-windows-i686-16.0a5.tar.gz",
@@ -3047,10 +3047,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.3/tor-expert-bundle-12.0.3-macos-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0a4-osx-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-osx-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.0.4-macos-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-macos-aarch64.tar.gz"
         },
@@ -3059,12 +3055,8 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-macos-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-macos-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-macos-aarch64.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.0.5-macos-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-macos-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-osx-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-osx-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0a5-macos-aarch64.tar.gz",
@@ -3073,6 +3065,14 @@
         {
             "file_name": "tor-expert-bundle-12.0a5-macos-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a5/tor-expert-bundle-12.0a5-macos-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-macos-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-macos-aarch64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-macos-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-macos-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0.6-macos-aarch64.tar.gz",
@@ -3147,14 +3147,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a3/tor-expert-bundle-12.5a3-macos-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a4-macos-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-macos-aarch64.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-macos-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-macos-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.5.4-macos-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-macos-aarch64.tar.gz"
         },
@@ -3163,12 +3155,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-macos-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-macos-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-macos-aarch64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-macos-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-macos-aarch64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-macos-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-macos-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-macos-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-macos-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a5-macos-aarch64.tar.gz",
@@ -3179,12 +3171,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a5/tor-expert-bundle-12.5a5-macos-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-macos-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-macos-aarch64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-macos-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-macos-aarch64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-macos-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-macos-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-macos-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-macos-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5.6-macos-aarch64.tar.gz",
@@ -3193,6 +3185,14 @@
         {
             "file_name": "tor-expert-bundle-12.5.6-macos-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.6/tor-expert-bundle-12.5.6-macos-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-macos-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-macos-aarch64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-macos-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-macos-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a7-macos-aarch64.tar.gz",
@@ -3211,20 +3211,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0/tor-expert-bundle-macos-x86_64-13.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-macos-aarch64-13.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-macos-x86_64-13.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-13.0a1-macos-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-macos-aarch64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a1-macos-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-macos-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-macos-aarch64-13.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-macos-x86_64-13.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a2-macos-aarch64.tar.gz",
@@ -3275,20 +3275,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.5/tor-expert-bundle-macos-x86_64-13.0.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-macos-aarch64-13.0a6.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-macos-x86_64-13.0a6.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-macos-aarch64-13.0.6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-x86_64-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-macos-x86_64-13.0.6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-macos-aarch64-13.0a6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-macos-x86_64-13.0a6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-13.0.7.tar.gz",
@@ -3379,20 +3379,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5/tor-expert-bundle-macos-x86_64-13.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-macos-aarch64-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-macos-x86_64-13.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-macos-aarch64-13.5.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-x86_64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-macos-x86_64-13.5.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-macos-aarch64-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-macos-x86_64-13.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-13.5a2.tar.gz",
@@ -3411,14 +3411,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.2/tor-expert-bundle-macos-x86_64-13.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-macos-aarch64-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-macos-x86_64-13.5a3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-13.5.3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-macos-aarch64-13.5.3.tar.gz"
         },
@@ -3427,12 +3419,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-macos-x86_64-13.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-macos-aarch64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-aarch64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-macos-aarch64-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-x86_64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-macos-x86_64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-x86_64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-macos-x86_64-13.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-13.5a4.tar.gz",
@@ -3441,6 +3433,14 @@
         {
             "file_name": "tor-expert-bundle-macos-x86_64-13.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a4/tor-expert-bundle-macos-x86_64-13.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-macos-aarch64-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-macos-x86_64-13.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-13.5.5.tar.gz",
@@ -3715,20 +3715,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.1/tor-expert-bundle-macos-x86_64-14.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-macos-aarch64-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-macos-x86_64-14.0.2.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-macos-aarch64-14.0a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-x86_64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-macos-x86_64-14.0a2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-macos-aarch64-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-macos-x86_64-14.0.2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.0.3.tar.gz",
@@ -3747,20 +3747,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a3/tor-expert-bundle-macos-x86_64-14.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-macos-aarch64-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-macos-x86_64-14.0.4.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-macos-aarch64-14.0a4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-x86_64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-macos-x86_64-14.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-macos-aarch64-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-macos-x86_64-14.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.0.5.tar.gz",
@@ -3843,14 +3843,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5/tor-expert-bundle-macos-x86_64-14.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-macos-aarch64-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-macos-x86_64-14.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-14.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-macos-aarch64-14.5.1.tar.gz"
         },
@@ -3859,12 +3851,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-macos-x86_64-14.5.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-macos-aarch64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-macos-aarch64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-macos-aarch64-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-macos-x86_64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-macos-x86_64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-macos-x86_64-14.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.5.2.tar.gz",
@@ -3875,12 +3867,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.2/tor-expert-bundle-macos-x86_64-14.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-macos-aarch64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-macos-aarch64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-macos-aarch64-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-macos-x86_64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-macos-x86_64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-macos-x86_64-14.5a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.5.3.tar.gz",
@@ -3891,12 +3883,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.3/tor-expert-bundle-macos-x86_64-14.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-macos-aarch64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-aarch64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-macos-aarch64-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-x86_64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-macos-x86_64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-x86_64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-macos-x86_64-14.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.5a4.tar.gz",
@@ -3905,6 +3897,14 @@
         {
             "file_name": "tor-expert-bundle-macos-x86_64-14.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a4/tor-expert-bundle-macos-x86_64-14.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-macos-aarch64-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-macos-x86_64-14.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-14.5.5.tar.gz",
@@ -4219,20 +4219,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0/tor-expert-bundle-macos-x86_64-16.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-macos-aarch64-16.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-macos-x86_64-16.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-macos-aarch64-16.0a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-x86_64-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-macos-x86_64-16.0a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-macos-aarch64-16.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-macos-x86_64-16.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-16.0a2.tar.gz",
@@ -4243,14 +4243,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-macos-x86_64-16.0a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-macos-aarch64-16.0.3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-macos-x86_64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-macos-x86_64-16.0.3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-macos-aarch64-16.0a3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-macos-aarch64-16.0a3.tar.gz"
         },
@@ -4259,12 +4251,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-macos-x86_64-16.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-aarch64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-macos-aarch64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-aarch64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-macos-aarch64-16.0.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-macos-x86_64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-macos-x86_64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-macos-x86_64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-macos-x86_64-16.0.3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-16.0a4.tar.gz",
@@ -4273,6 +4265,14 @@
         {
             "file_name": "tor-expert-bundle-macos-x86_64-16.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a4/tor-expert-bundle-macos-x86_64-16.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-aarch64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-macos-aarch64-16.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-macos-x86_64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-macos-x86_64-16.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-macos-aarch64-16.0a5.tar.gz",
@@ -4405,14 +4405,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.3/tor-expert-bundle-12.0.3-linux-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0a4-linux-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-linux-i686.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.0a4-linux-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-linux-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.0.4-linux-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-linux-i686.tar.gz"
         },
@@ -4421,12 +4413,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-linux-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-linux-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-linux-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-linux-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-linux-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-linux-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-linux-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-linux-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-linux-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0a5-linux-i686.tar.gz",
@@ -4435,6 +4427,14 @@
         {
             "file_name": "tor-expert-bundle-12.0a5-linux-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a5/tor-expert-bundle-12.0a5-linux-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-linux-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-linux-i686.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-linux-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-linux-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0.6-linux-i686.tar.gz",
@@ -4509,14 +4509,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a3/tor-expert-bundle-12.5a3-linux-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a4-linux-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-linux-i686.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-linux-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-linux-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.5.4-linux-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-linux-i686.tar.gz"
         },
@@ -4525,12 +4517,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-linux-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-linux-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-linux-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-linux-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-linux-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-linux-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-linux-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-linux-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-linux-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a5-linux-i686.tar.gz",
@@ -4541,12 +4533,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a5/tor-expert-bundle-12.5a5-linux-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-linux-i686.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-linux-i686.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-linux-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-linux-i686.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-linux-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-linux-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-linux-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-linux-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5.6-linux-i686.tar.gz",
@@ -4555,6 +4547,14 @@
         {
             "file_name": "tor-expert-bundle-12.5.6-linux-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.6/tor-expert-bundle-12.5.6-linux-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-linux-i686.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-linux-i686.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-linux-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-linux-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a7-linux-i686.tar.gz",
@@ -4573,20 +4573,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0/tor-expert-bundle-linux-x86_64-13.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-linux-i686-13.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-13.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-linux-x86_64-13.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-13.0a1-linux-i686.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-linux-i686.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a1-linux-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a1/tor-expert-bundle-13.0a1-linux-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-linux-i686-13.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-13.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-linux-x86_64-13.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-13.0a2-linux-i686.tar.gz",
@@ -4637,20 +4637,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.5/tor-expert-bundle-linux-x86_64-13.0.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-linux-i686-13.0a6.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-13.0a6.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-linux-x86_64-13.0a6.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-linux-i686-13.0.6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-x86_64-13.0.6.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.6/tor-expert-bundle-linux-x86_64-13.0.6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-linux-i686-13.0a6.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-13.0a6.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a6/tor-expert-bundle-linux-x86_64-13.0a6.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-13.0.7.tar.gz",
@@ -4741,20 +4741,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5/tor-expert-bundle-linux-x86_64-13.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-linux-i686-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-linux-x86_64-13.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-linux-i686-13.5.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-x86_64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-linux-x86_64-13.5.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-linux-i686-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-linux-x86_64-13.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-13.5a2.tar.gz",
@@ -4773,14 +4773,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.2/tor-expert-bundle-linux-x86_64-13.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-linux-i686-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-linux-x86_64-13.5a3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-13.5.3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-linux-i686-13.5.3.tar.gz"
         },
@@ -4789,12 +4781,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-linux-x86_64-13.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-linux-i686-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-i686-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-linux-i686-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-x86_64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-linux-x86_64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-x86_64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-linux-x86_64-13.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-13.5a4.tar.gz",
@@ -4803,6 +4795,14 @@
         {
             "file_name": "tor-expert-bundle-linux-x86_64-13.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a4/tor-expert-bundle-linux-x86_64-13.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-linux-i686-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-linux-x86_64-13.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-13.5.5.tar.gz",
@@ -4925,20 +4925,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.1/tor-expert-bundle-linux-x86_64-14.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-linux-i686-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-linux-x86_64-14.0.2.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-linux-i686-14.0a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-x86_64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-linux-x86_64-14.0a2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-linux-i686-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-linux-x86_64-14.0.2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.0.3.tar.gz",
@@ -4957,20 +4957,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a3/tor-expert-bundle-linux-x86_64-14.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-linux-i686-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-linux-x86_64-14.0.4.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-linux-i686-14.0a4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-x86_64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-linux-x86_64-14.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-linux-i686-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-linux-x86_64-14.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.0.5.tar.gz",
@@ -5053,14 +5053,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5/tor-expert-bundle-linux-x86_64-14.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-linux-i686-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-linux-x86_64-14.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-i686-14.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-linux-i686-14.5.1.tar.gz"
         },
@@ -5069,12 +5061,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-linux-x86_64-14.5.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-linux-i686-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-linux-i686-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-linux-i686-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-linux-x86_64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-linux-x86_64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-linux-x86_64-14.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.5.2.tar.gz",
@@ -5085,12 +5077,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.2/tor-expert-bundle-linux-x86_64-14.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-linux-i686-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-linux-i686-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-linux-i686-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-linux-x86_64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-linux-x86_64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-linux-x86_64-14.5a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.5.3.tar.gz",
@@ -5101,12 +5093,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.3/tor-expert-bundle-linux-x86_64-14.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-i686-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-linux-i686-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-i686-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-linux-i686-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-x86_64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-linux-x86_64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-x86_64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-linux-x86_64-14.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.5a4.tar.gz",
@@ -5115,6 +5107,14 @@
         {
             "file_name": "tor-expert-bundle-linux-x86_64-14.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a4/tor-expert-bundle-linux-x86_64-14.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-i686-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-linux-i686-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-linux-x86_64-14.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-i686-14.5.5.tar.gz",
@@ -5429,20 +5429,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0/tor-expert-bundle-linux-x86_64-16.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-aarch64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-linux-aarch64-16.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-linux-x86_64-16.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-aarch64-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-linux-aarch64-16.0a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-x86_64-16.0a1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-linux-x86_64-16.0a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-aarch64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-linux-aarch64-16.0.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-linux-x86_64-16.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-aarch64-16.0a2.tar.gz",
@@ -5453,14 +5453,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-linux-x86_64-16.0a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-aarch64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-linux-aarch64-16.0.3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-linux-x86_64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-linux-x86_64-16.0.3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-linux-aarch64-16.0a3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-linux-aarch64-16.0a3.tar.gz"
         },
@@ -5469,12 +5461,12 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-linux-x86_64-16.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-aarch64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-linux-aarch64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-aarch64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-linux-aarch64-16.0.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-linux-x86_64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-linux-x86_64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-linux-x86_64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-linux-x86_64-16.0.3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-aarch64-16.0a4.tar.gz",
@@ -5483,6 +5475,14 @@
         {
             "file_name": "tor-expert-bundle-linux-x86_64-16.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a4/tor-expert-bundle-linux-x86_64-16.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-aarch64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-linux-aarch64-16.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-linux-x86_64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-linux-x86_64-16.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-linux-aarch64-16.0a5.tar.gz",
@@ -5647,22 +5647,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.3/tor-expert-bundle-12.0.3-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0a4-android-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-aarch64.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.0a4-android-armv7.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-armv7.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.0a4-android-x86.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-x86.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.0a4-android-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.0.4-android-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-android-aarch64.tar.gz"
         },
@@ -5679,20 +5663,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.4/tor-expert-bundle-12.0.4-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-android-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-aarch64.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-android-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-aarch64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-android-armv7.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-armv7.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-android-armv7.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-armv7.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-android-x86.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-x86.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-android-x86.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-x86.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.0.5-android-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.0a4-android-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a4/tor-expert-bundle-12.0a4-android-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0a5-android-aarch64.tar.gz",
@@ -5709,6 +5693,22 @@
         {
             "file_name": "tor-expert-bundle-12.0a5-android-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0a5/tor-expert-bundle-12.0a5-android-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-android-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-aarch64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-android-armv7.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-armv7.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-android-x86.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-x86.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.0.5-android-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.0.5/tor-expert-bundle-12.0.5-android-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.0.6-android-aarch64.tar.gz",
@@ -5855,22 +5855,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a3/tor-expert-bundle-12.5a3-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a4-android-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-aarch64.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-android-armv7.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-armv7.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-android-x86.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-x86.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-12.5a4-android-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-x86_64.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-12.5.4-android-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-android-aarch64.tar.gz"
         },
@@ -5887,20 +5871,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.4/tor-expert-bundle-12.5.4-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-android-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-aarch64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-android-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-aarch64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-android-armv7.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-armv7.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-android-armv7.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-armv7.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-android-x86.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-x86.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-android-x86.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-x86.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5.5-android-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5a4-android-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a4/tor-expert-bundle-12.5a4-android-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a5-android-aarch64.tar.gz",
@@ -5919,20 +5903,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a5/tor-expert-bundle-12.5a5-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-android-aarch64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-aarch64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-android-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-aarch64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-android-armv7.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-armv7.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-android-armv7.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-armv7.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-android-x86.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-x86.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-android-x86.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-x86.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-12.5a6-android-x86_64.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-x86_64.tar.gz"
+            "file_name": "tor-expert-bundle-12.5.5-android-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.5/tor-expert-bundle-12.5.5-android-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5.6-android-aarch64.tar.gz",
@@ -5949,6 +5933,22 @@
         {
             "file_name": "tor-expert-bundle-12.5.6-android-x86_64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5.6/tor-expert-bundle-12.5.6-android-x86_64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-android-aarch64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-aarch64.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-android-armv7.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-armv7.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-android-x86.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-x86.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-12.5a6-android-x86_64.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/12.5a6/tor-expert-bundle-12.5a6-android-x86_64.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-12.5a7-android-aarch64.tar.gz",
@@ -5999,22 +5999,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.1/tor-expert-bundle-android-x86_64-13.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-13.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-aarch64-13.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-13.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-armv7-13.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-13.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-x86-13.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-13.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-x86_64-13.0.2.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-13.0a2-android-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a2/tor-expert-bundle-13.0a2-android-aarch64.tar.gz"
         },
@@ -6031,20 +6015,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a2/tor-expert-bundle-13.0a2-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-13.0a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-aarch64-13.0a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-13.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-aarch64-13.0.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-13.0a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-armv7-13.0a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-13.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-armv7-13.0.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86-13.0a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-x86-13.0a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86-13.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-x86-13.0.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-13.0a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-x86_64-13.0a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-13.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.2/tor-expert-bundle-android-x86_64-13.0.2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-13.0.3.tar.gz",
@@ -6061,6 +6045,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-13.0.3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0.3/tor-expert-bundle-android-x86_64-13.0.3.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-13.0a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-aarch64-13.0a3.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-13.0a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-armv7-13.0a3.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-13.0a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-x86-13.0a3.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-13.0a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.0a3/tor-expert-bundle-android-x86_64-13.0a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-13.0.4.tar.gz",
@@ -6271,22 +6271,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5/tor-expert-bundle-android-x86_64-13.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-aarch64-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-armv7-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-x86-13.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-13.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-x86_64-13.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-android-aarch64-13.5.1.tar.gz"
         },
@@ -6301,6 +6285,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-13.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.1/tor-expert-bundle-android-x86_64-13.5.1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-aarch64-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-armv7-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-x86-13.5a1.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-13.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a1/tor-expert-bundle-android-x86_64-13.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-13.5a2.tar.gz",
@@ -6335,22 +6335,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.2/tor-expert-bundle-android-x86_64-13.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-aarch64-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-armv7-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-x86-13.5a3.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-13.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-x86_64-13.5a3.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64-13.5.3.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-android-aarch64-13.5.3.tar.gz"
         },
@@ -6367,20 +6351,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.3/tor-expert-bundle-android-x86_64-13.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-aarch64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-aarch64-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-armv7-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-armv7-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-x86-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-x86-13.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-13.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-x86_64-13.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-13.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a3/tor-expert-bundle-android-x86_64-13.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-13.5a4.tar.gz",
@@ -6397,6 +6381,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-13.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5a4/tor-expert-bundle-android-x86_64-13.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-aarch64-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-armv7-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-x86-13.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-13.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/13.5.4/tor-expert-bundle-android-x86_64-13.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-13.5a5.tar.gz",
@@ -6575,22 +6575,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.1/tor-expert-bundle-android-x86_64-14.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-aarch64-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-armv7-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-x86-14.0.2.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-14.0.2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-x86_64-14.0.2.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-android-aarch64-14.0a2.tar.gz"
         },
@@ -6605,6 +6589,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-14.0a2.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a2/tor-expert-bundle-android-x86_64-14.0a2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-aarch64-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-armv7-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-x86-14.0.2.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-14.0.2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.2/tor-expert-bundle-android-x86_64-14.0.2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.0.3.tar.gz",
@@ -6639,22 +6639,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a3/tor-expert-bundle-android-x86_64-14.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-aarch64-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-armv7-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-x86-14.0.4.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-14.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-x86_64-14.0.4.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-android-aarch64-14.0a4.tar.gz"
         },
@@ -6669,6 +6653,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-14.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0a4/tor-expert-bundle-android-x86_64-14.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-aarch64-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-armv7-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-x86-14.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-14.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.0.4/tor-expert-bundle-android-x86_64-14.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.0.5.tar.gz",
@@ -6831,22 +6831,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5/tor-expert-bundle-android-x86_64-14.5.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-aarch64-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-armv7-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-x86-14.5a1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-14.5a1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-x86_64-14.5a1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64-14.5.1.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-android-aarch64-14.5.1.tar.gz"
         },
@@ -6863,20 +6847,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.1/tor-expert-bundle-android-x86_64-14.5.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-aarch64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-aarch64-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-armv7-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-armv7-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-x86-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-x86-14.5a1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-14.5a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-x86_64-14.5a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-14.5a1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a1/tor-expert-bundle-android-x86_64-14.5a1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.5.2.tar.gz",
@@ -6895,20 +6879,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.2/tor-expert-bundle-android-x86_64-14.5.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-aarch64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-aarch64-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-armv7-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-armv7-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-x86-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-x86-14.5a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-14.5a3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-x86_64-14.5a3.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-14.5a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a2/tor-expert-bundle-android-x86_64-14.5a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.5.3.tar.gz",
@@ -6927,20 +6911,20 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.3/tor-expert-bundle-android-x86_64-14.5.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-aarch64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-aarch64-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-armv7-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-armv7-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-x86-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-x86-14.5a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-14.5.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-x86_64-14.5.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-14.5a3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a3/tor-expert-bundle-android-x86_64-14.5a3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.5a4.tar.gz",
@@ -6957,6 +6941,22 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-14.5a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5a4/tor-expert-bundle-android-x86_64-14.5a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-aarch64-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-armv7-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-x86-14.5.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-14.5.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/14.5.4/tor-expert-bundle-android-x86_64-14.5.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-14.5.5.tar.gz",
@@ -7595,18 +7595,6 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0/tor-expert-bundle-android-x86_64-16.0.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-aarch64-16.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-armv7-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-armv7-16.0.1.tar.gz"
-        },
-        {
-            "file_name": "tor-expert-bundle-android-x86_64-16.0.1.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-x86_64-16.0.1.tar.gz"
-        },
-        {
             "file_name": "tor-expert-bundle-android-aarch64.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-android-aarch64.tar.gz"
         },
@@ -7619,16 +7607,16 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a1/tor-expert-bundle-android-x86_64.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-16.0a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-aarch64-16.0a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-aarch64-16.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-16.0a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-armv7-16.0a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-armv7-16.0.1.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-16.0a2.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-x86_64-16.0a2.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-16.0.1.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-expert-bundle-android-x86_64-16.0.1.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-16.0.2.tar.gz",
@@ -7643,16 +7631,16 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.2/tor-expert-bundle-android-x86_64-16.0.2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-aarch64-16.0.3.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-16.0a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-aarch64-16.0a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-armv7-16.0.3.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-16.0a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-armv7-16.0a2.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-16.0.3.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-x86_64-16.0.3.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-16.0a2.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a2/tor-expert-bundle-android-x86_64-16.0a2.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-16.0a3.tar.gz",
@@ -7667,16 +7655,16 @@
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a3/tor-expert-bundle-android-x86_64-16.0a3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-aarch64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-aarch64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-aarch64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-aarch64-16.0.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-armv7-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-armv7-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-armv7-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-armv7-16.0.3.tar.gz"
         },
         {
-            "file_name": "tor-expert-bundle-android-x86_64-16.0.4.tar.gz",
-            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-x86_64-16.0.4.tar.gz"
+            "file_name": "tor-expert-bundle-android-x86_64-16.0.3.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-expert-bundle-android-x86_64-16.0.3.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-16.0a4.tar.gz",
@@ -7689,6 +7677,18 @@
         {
             "file_name": "tor-expert-bundle-android-x86_64-16.0a4.tar.gz",
             "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0a4/tor-expert-bundle-android-x86_64-16.0a4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-aarch64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-aarch64-16.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-armv7-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-armv7-16.0.4.tar.gz"
+        },
+        {
+            "file_name": "tor-expert-bundle-android-x86_64-16.0.4.tar.gz",
+            "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-expert-bundle-android-x86_64-16.0.4.tar.gz"
         },
         {
             "file_name": "tor-expert-bundle-android-aarch64-16.0a5.tar.gz",
